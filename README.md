@@ -1,4 +1,4 @@
-# License Plate Detection using OpenCV and Haar Cascade Classifier
+# WORKSHOP-05: License Plate Detection using OpenCV and Haar Cascade Classifier
 ### Name: N.KANISHKA
 ### Register Number: 212225230127
 ## Aim
